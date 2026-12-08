@@ -1,6 +1,6 @@
-# SUG — Sistema Unificado de Gamificación
+# SUG
 
-SUG es una aplicación educativa web que permite aprender y practicar contenidos mediante preguntas organizadas por **temas** y **niveles**. Incluye una guía de estudio por tema y elementos de gamificación para seguir el progreso: puntaje, logros y ranking.
+SUG es una aplicación educativa web que permite aprender y practicar matematicas mediante preguntas organizadas por **temas** y **niveles**. Incluye una guía de estudio por tema y elementos de gamificación para seguir el progreso: puntaje, logros y ranking.
 
 ## ¿Qué ofrece?
 
